@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<form id="registrationForm" novalidate>
+
+<h1>Create Account</h1>
+
+<p class="subtitle">
+Fill the details given below to get registered.
+</p>
+
+<!-- Personal Information -->
+
+<div class="section-title">
+<i class="fa-solid fa-user"></i>
+Personal Information
+</div>
+
+<div class="row">
+
+<div class="input-box">
+
+<label for="firstName">First Name</label>
+<div class="input-field"><i class="fa-solid fa-user"></i>
+<input type="text"id="firstName" placeholder="Enter First Name" maxlength="25" autocomplete="given-name">
+</div>
+<small class="error" id="firstNameError"></small>
+</div>
+
+<div class="input-box">
+
+<label for="lastName">Last Name</label>
+
+<div class="input-field">
+<i class="fa-solid fa-user"></i>
+<input type="text"id="lastName" placeholder="Enter Last Name" maxlength="25" autocomplete="family-name">
+</div>
+<small class="error" id="lastNameError"></small>
+</div>
+
+</div>
+
+<div class="input-box">
+<label for="username">Username</label>
+<div class="input-field">
+<i class="fa-solid fa-at"></i>
+
+<input type="text" id="username" placeholder="Choose Username" maxlength="15">
+</div>
+<small class="error" id="usernameError"></small>
+</div>
+
+<div class="input-box">
+<label for="email">Email Address</label>
+<div class="input-field">
+<i class="fa-solid fa-envelope"></i>
+<input type="email" id="email" placeholder="example@gmail.com">
+</div>
+<small class="error" id="emailError"></small>
+</div>
+
+<div class="input-box">
+
+    <label for="phone">Phone Number</label>
+
+    <div class="phone-container">
+
+        <div class="country-code">
+
+            <select id="countryCode">
+                <option value="+91">+91</option>
+                <option value="+1">+71</option>
+                <option value="+1">+1</option>
+                
+            </select>
+
+        </div>
+
+        <div class="input-field">
+
+            <i class="fa-solid fa-phone"></i>
+
+            <input
+            type="tel"
+            id="phone"
+            maxlength="10"
+            placeholder="Enter Phone Number">
+
+        </div>
+
+    </div>
+
+    <small class="error" id="phoneError"></small>
+
+</div>
+
+<div class="row">
+<div class="input-box">
+<label for="dob">Date of Birth</label>
+<div class="input-field">
+<input type="date" id="dob">
+</div>
+<small class="error" id="dobError"></small>
+</div>
+
+<div class="input-box">
+<label>Gender</label>
+<div class="gender"><label>
+<input type="radio" name="gender" value="Male">Male</label>
+
+<label><input type="radio" name="gender" value="Female">Female</label>
+
+<label><input type="radio" name="gender" value="Other">Other</label>
+</div>
+<small class="error" id="genderError"></small>
+</div>
+</div>
+
+<!-- Account details -->
+
+<div class="section-title">
+<i class="fa-solid fa-lock"></i>Account Details</div>
+
+<!-- Password -->
+
+<div class="input-box">
+<label for="password">Password</label>
+<div class="input-field password-box">
+<i class="fa-solid fa-lock"></i>
+<input type="password" id="password" placeholder="Create Password">
+<i class="fa-solid fa-eye togglePassword"
+data-target="password"></i>
+</div>
+<small class="error" id="passwordError"></small>
+
+<div class="strength">
+
+<div id="strengthBar"></div>
+
+</div>
+
+<p id="strengthText">Password Strength</p>
+
+</div>
+
+<div class="input-box">
+
+<label for="confirmPassword">Confirm Password</label>
+<div class="input-field password-box"><i class="fa-solid fa-lock"></i>
+<input type="password" id="confirmPassword" placeholder="Confirm Password">
+<i class="fa-solid fa-eye togglePassword" data-target="confirmPassword"></i>
+</div>
+<small class="error"id="confirmPasswordError"></small>
+</div>
+
+
+<div class="section-title">
+    <i class="fa-solid fa-location-dot"></i>
+    Address Details
+</div>
+
+<div class="input-box">
+    <label for="address">Address</label>
+
+    <textarea id="address" rows="4" maxlength="250" placeholder="Enter your full address"></textarea>
+    <div class="char-counter">
+        <span id="addressCount">0</span>/250 Characters
+    </div>
+   <small class="error" id="addressError"></small>
+</div>
+
+<div class="row">
+<div class="input-box">
+<label for="city">City</label>
+<div class="input-field"><i class="fa-solid fa-city"></i>
+<input type="text" id="city" placeholder="City">
+</div>
+<small class="error" id="cityError"></small>
+</div>
+
+    <div class="input-box">
+
+        <label for="state"> State</label>
+
+        <div class="input-field"><i class="fa-solid fa-map"></i>
+       <input type="text" id="state" placeholder="State">
+    </div><small class="error" id="stateError"></small>
+
+    </div>
+
+</div>
+
+<div class="row">
+
+    <div class="input-box">
+        <label for="country">Country</label>
+
+        <div class="input-field">
+
+            <select id="country">
+
+                <option value="">Select Country</option>
+
+                <option>India</option>
+
+                <option>USA</option>
+
+                <option>Canada</option>
+
+                <option>Australia</option>
+
+                <option>United Kingdom</option>
+
+                <option>Germany</option>
+
+            </select>
+
+        </div>
+
+        <small class="error" id="countryError"></small>
+
+    </div>
+
+    <div class="input-box">
+
+        <label for="pincode">Pincode</label>
+
+        <div class="input-field">
+       <i class="fa-solid fa-location-pin"></i>
+       <input type="text" id="pincode"maxlength="6"placeholder="Pincode">
+      </div><small class="error" id="pincodeError"></small>
+
+    </div>
+
+</div>
+
+
+<div class="section-title">
+
+    <i class="fa-solid fa-image"></i>
+
+    Profile Picture
+
+</div>
+
+<div class="upload-area">
+
+    <img
+    src="https://cdn-icons-png.flaticon.com/512/149/149071.png" id="previewImage" alt="Preview">
+<input type="file" id="profileImage" accept=".jpg,.jpeg,.png,.avif">
+
+    <small class="error" id="imageError"></small>
+
+</div>
+
+<div class="checkbox-group">
+
+<label><input type="checkbox" id="terms">I agree to the
+<a href="#">Terms & Conditions</a>
+</label>
+
+<small class="error" id="termsError"></small>
+
+</div>
+
+<div class="button-group">
+
+<button type="submit" id="registerBtn"><i class="fa-solid fa-user-plus"></i>Register</button>
+
+<button type="reset"><i class="fa-solid fa-rotate-left"></i>Reset</button>
+
+</div>
+
+</form>
+
+</div>
+
+<div class="loading-screen" id="loadingScreen">
+
+<div class="loader"></div>
+
+<p>Creating Your Account...</p>
+
+</div>
+
+<div class="success-modal" id="successModal">
+
+<div class="modal-box"><i class="fa-solid fa-circle-check"></i>
+
+<h2>Registration Successful</h2>
+
+<p>Your account has been created successfully.</p>
+
+<button id="closeModal">Continue</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
